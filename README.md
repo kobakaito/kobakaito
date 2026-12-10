@@ -19,7 +19,7 @@
 
 ### 💼 Experience
 
-<img src="assets/timeline-dark.svg" width="100%" alt="Experience timeline: Nagase (Toshin) 2025.01–, Euxir 2025.06–2025.10, Sansan 2026.03, CyberAgent 2026.06, Mercari (Merpay) 2026.08–2026.10" />
+<img src="assets/timeline-dark.svg?v=2" width="100%" alt="Experience timeline: Nagase (Toshin) 2025.01–, Euxir 2025.06–2025.10, Sansan 2026.03, CyberAgent 2026.06, Mercari (Merpay) 2026.08–2026.10" />
 
 <details>
 <summary>Details</summary>
