@@ -13,26 +13,33 @@
 ### 👋 About
 
 - 🎓 B.S. student (3rd Year) in Computer Science and Engineering, **Waseda University**
-- 🏫 **Executive Member, Engineering** at Nagase (Toshin) — designing, building, operating the educational platform system
+- 🏫 **Co-Head of Engineering** at Nagase (Toshin) — leading product development and operations of the educational platform, managing the engineering division of 30+ engineers
 - 🎹 Away from one keyboard, I play the piano
 - ✈️ Traveling around the world
 
 ### 💼 Experience
 
-<img src="assets/timeline-dark.svg" width="100%" alt="Experience timeline: Nagase (Toshin) 2025.01–, Euxir 2025.06–2025.10, Sansan 2026.03, CyberAgent 2026.06, Mercari (Merpay) 2026.08–" />
+<img src="assets/timeline-dark.svg" width="100%" alt="Experience timeline: Nagase (Toshin) 2025.01–, Euxir 2025.06–2025.10, Sansan 2026.03, CyberAgent 2026.06, Mercari (Merpay) 2026.08–2026.10" />
 
 <details>
 <summary>Details</summary>
 
 | When | Where | What |
 | --- | --- | --- |
-| 2026.08 – | **Mercari (Merpay)** | Software Engineer Intern — Payment Platform |
+| 2026.08 – 2026.10 | **Mercari (Merpay)** | Software Engineer Intern — Payment Platform, Balance Team ([blog](https://engineering.mercari.com/blog/entry/20261027-1ac9405984/)) |
 | 2026.06 | **CyberAgent** | CA Tech Job — ABEMA Monetize Platform ([blog](https://developers.cyberagent.co.jp/blog/archives/64534/)) |
 | 2026.03 | **Sansan** | Software Engineer Intern — Sansan Data Hub |
 | 2025.06 – 2025.10 | **Euxir** | Freelance Software Engineer (Go / MySQL) |
-| 2025.01 – | **Nagase (Toshin)** | Software Engineer → Project Lead → Executive Member, Engineering |
+| 2025.01 – | **Nagase (Toshin)** | Software Engineer → Technical Lead (2025.11 – 2026.03) → Co-Head of Engineering (2026.04 –) |
 
 </details>
+
+### 📝 Writing
+
+- **Mercari Engineering** — [[インターン体験記] 加盟店精算を支える Settlement Service のリアーキテクチャの取り組み](https://engineering.mercari.com/blog/entry/20261027-1ac9405984/)<br />
+  <sub>Re-architecting the Settlement Service behind Merpay's merchant settlement, from my 3-month internship</sub>
+- **CyberAgent Developers Blog** — [ABEMA の課金導線を壊さずに運用負荷を改善する](https://developers.cyberagent.co.jp/blog/archives/64534/)<br />
+  <sub>Reducing the operational load of ABEMA's billing flow without breaking it, from CA Tech Job</sub>
 
 ### 🛠 Tech Stack
 
