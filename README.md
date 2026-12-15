@@ -1,31 +1,25 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="Kaito Kobayashi — Software Engineer · CS undergrad at Waseda University" />
-</picture>
+<p align="center">
+  <img src="assets/header-dark.svg" width="100%" alt="Kaito Kobayashi — Software Engineer · CS undergrad at Waseda University" />
+</p>
 
-<br />
+<p align="center">
+  <a href="https://www.linkedin.com/in/kaito-kobayashi-85796b2b0/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-about-dark.svg" />
-  <img src="assets/label-about-light.svg" width="100%" alt="About" />
-</picture>
+---
 
-- B.S. student (3rd Year) in Computer Science and Engineering, **Waseda University**
-- **Co-Head of Engineering** at Nagase (Toshin) — leading product development and operations of the educational platform, managing the engineering division of 30+ engineers
-- Away from one keyboard, I play the piano
-- Traveling around the world
+### 👋 About
 
-<br />
+- 🎓 B.S. student (3rd Year) in Computer Science and Engineering, **Waseda University**
+- 🏫 **Co-Head of Engineering** at Nagase (Toshin) — leading product development and operations of the educational platform, managing the engineering division of 30+ engineers
+- 🎹 Away from one keyboard, I play the piano
+- ✈️ Traveling around the world
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-experience-dark.svg" />
-  <img src="assets/label-experience-light.svg" width="100%" alt="Experience" />
-</picture>
+### 💼 Experience
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg" />
-  <img src="assets/experience-light.svg" width="100%" alt="Experience: Nagase (Toshin) 2025.01–, Mercari (Merpay) 2026.08–2026.10, CyberAgent 2026.06, Sansan 2026.03, Euxir 2025.06–2025.10" />
-</picture>
+<img src="assets/experience-timeline-dark.svg" width="100%" alt="Experience timeline: Nagase (Toshin) 2025.01–, Euxir 2025.06–2025.10, Sansan 2026.03, CyberAgent 2026.06, Mercari (Merpay) 2026.08–2026.10" />
 
 <details>
 <summary>Details</summary>
@@ -40,41 +34,32 @@
 
 </details>
 
-<br />
+### 📝 Writing
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-writing-dark.svg" />
-  <img src="assets/label-writing-light.svg" width="100%" alt="Writing" />
-</picture>
+- **Mercari Engineering** — [[インターン体験記] 加盟店精算を支える Settlement Service のリアーキテクチャの取り組み](https://engineering.mercari.com/blog/entry/20261027-1ac9405984/)<br />
+  <sub>Re-architecting the Settlement Service behind Merpay's merchant settlement, from my 3-month internship</sub>
+- **CyberAgent Developers Blog** — [ABEMA の課金導線を壊さずに運用負荷を改善する](https://developers.cyberagent.co.jp/blog/archives/64534/)<br />
+  <sub>Reducing the operational load of ABEMA's billing flow without breaking it, from CA Tech Job</sub>
 
-[[インターン体験記] 加盟店精算を支える Settlement Service のリアーキテクチャの取り組み ↗](https://engineering.mercari.com/blog/entry/20261027-1ac9405984/)<br />
-<sub><b>MERCARI ENGINEERING</b> — Re-architecting the Settlement Service behind Merpay's merchant settlement, from my 3-month internship</sub>
+### 🛠 Tech Stack
 
-[ABEMA の課金導線を壊さずに運用負荷を改善する ↗](https://developers.cyberagent.co.jp/blog/archives/64534/)<br />
-<sub><b>CYBERAGENT DEVELOPERS BLOG</b> — Reducing the operational load of ABEMA's billing flow without breaking it, from CA Tech Job</sub>
+<p>
+  <img src="https://skillicons.dev/icons?i=go,ruby,rails,ts,react,nextjs,postgres,mysql" alt="Languages, frameworks and databases" />
+  <img src="assets/spanner.svg" width="48" height="48" alt="Spanner" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,terraform,docker,grafana,git,github" alt="Infrastructure and tools" />
+  <img src="assets/otel.svg" width="48" height="48" alt="OpenTelemetry" />
+  <img src="assets/k6.svg" width="48" height="48" alt="k6" />
+</p>
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-stack-dark.svg" />
-  <img src="assets/label-stack-light.svg" width="100%" alt="Tech Stack" />
-</picture>
-
-<img src="assets/stack.svg" width="100%" alt="Go, Ruby, TypeScript, Rails, React, Next.js, PostgreSQL, MySQL, Spanner, AWS, Google Cloud, Azure, Terraform, Docker, Git, GitHub, Grafana, OpenTelemetry, k6" />
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-places-dark.svg" />
-  <img src="assets/label-places-light.svg" width="100%" alt="Places I've Been" />
-</picture>
+### ✈️ Places I've Been
 
 <p align="center">
   <a href="https://kobakaito.github.io/">
     <img src="assets/globe.gif" width="400" alt="Rotating globe tracing trips from Tokyo" />
   </a>
   <br />
-  <sub><a href="https://kobakaito.github.io/">Open the interactive globe ↗</a> — drag to spin, click a place to fly there</sub>
+  <sub>🖱️ <a href="https://kobakaito.github.io/">Open the interactive globe</a> — drag to spin, click a place to fly there</sub>
 </p>
 
 <p align="center">
@@ -83,12 +68,3 @@
   🇦🇪 UAE · 🇹🇷 Türkiye · 🇬🇷 Greece · 🇮🇹 Italy · 🇻🇦 Vatican City · 🇦🇹 Austria · 🇭🇺 Hungary<br />
   🇨🇿 Czechia · 🇵🇱 Poland · 🇩🇪 Germany · 🌺 Hawaii · 🇬🇺 Guam · 🇲🇵 Saipan
 </p>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-contact-dark.svg" />
-  <img src="assets/label-contact-light.svg" width="100%" alt="Contact" />
-</picture>
-
-[LinkedIn ↗](https://www.linkedin.com/in/kaito-kobayashi-85796b2b0/)
